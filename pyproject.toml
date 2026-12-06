@@ -1,0 +1,17 @@
+[project]
+name = "svmkit"
+version = "1.0.0"
+description = "Support vector machines from first principles in NumPy: SMO with WSS2, SVC, SVR, one class SVM, Platt scaling"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22"]
+license = {text = "MIT"}
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+svmkit = "svmkit.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
